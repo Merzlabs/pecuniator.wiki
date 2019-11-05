@@ -15,4 +15,5 @@ A first collection of the Javascript/Typescript objects and methods for the scri
 * `regex`
 * `equals`
 * `lt` & `gt`
+* `before` & `after`
 
