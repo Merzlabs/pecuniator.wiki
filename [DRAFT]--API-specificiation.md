@@ -7,7 +7,8 @@ A first collection of the Javascript/Typescript objects and methods for the scri
 
 # Utility Objects
 * Query
-  * Transaction Query
+  * TransactionQuery
+  * AccountQuery
 
 # Methods
 ## Property Methods
@@ -16,4 +17,5 @@ A first collection of the Javascript/Typescript objects and methods for the scri
 * `equals`
 * `lt` & `gt`
 * `before` & `after`
+* `or` & `and`.....
 
