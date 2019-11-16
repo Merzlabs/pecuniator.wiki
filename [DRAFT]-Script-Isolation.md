@@ -1,6 +1,4 @@
 # Use of WebWorkers?
 
-- Get DOMParser to work
-- Get camtts to work
-- Typescript (optional)
-- Load scripts from OS folder
+* Do not execute users code in main thread
+* Limit HTTP traffic!
