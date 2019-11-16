@@ -1,1 +1,1 @@
-Welcome to the pecuniator-app wiki!
+This is a collection of concepts and specs in pecuniator-app
