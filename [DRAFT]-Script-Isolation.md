@@ -6,3 +6,6 @@
 # Sandboxed iFrame
 * Limit HTTP traffic!
 * Isolate from main app
+
+# Lock electron down
+https://electronjs.org/docs/tutorial/security
